@@ -1,2 +1,7 @@
 # cache-layer-legacy-420
-Configuration management system
+
+Configuration cache for microservices architecture.
+
+## Usage
+
+Managed by the deployment automation system.
